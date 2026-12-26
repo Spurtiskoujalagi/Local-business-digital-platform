@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Business Owner Dashboard — LocalBiz</title>
+    <script src="/js/theme-init.js"></script>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <header id="site-header"></header>
+
+    <div class="dashboard-shell">
+      <aside class="dashboard-sidebar">
+        <div class="sidebar-heading">
+          <div class="sidebar-role-label">Business Owner</div>
+          <div class="sidebar-user-name" id="sidebar-user-name">Loading...</div>
+          <select id="owner-biz-selector" class="form-control" style="margin-top: 10px; padding: 7px 10px; font-size: 0.84rem;"></select>
+        </div>
+        <nav class="sidebar-nav" id="owner-sidebar-nav">
+          <button type="button" class="sidebar-link is-active" data-tab="overview"><span>Overview &amp; Stats</span></button>
+          <button type="button" class="sidebar-link" data-tab="profile"><span>Business Profile</span></button>
+          <button type="button" class="sidebar-link" data-tab="products"><span>Products</span></button>
+          <button type="button" class="sidebar-link" data-tab="services"><span>Services &amp; Slots</span></button>
+          <button type="button" class="sidebar-link" data-tab="bookings"><span>Bookings</span></button>
+          <button type="button" class="sidebar-link" data-tab="enquiries"><span>Enquiries</span></button>
+          <button type="button" class="sidebar-link" data-tab="verification"><span>Verification</span></button>
+          <button type="button" class="sidebar-link" data-tab="offers"><span>Offers &amp; Deals</span></button>
+          <button type="button" class="sidebar-link" data-tab="reviews"><span>Reviews</span></button>
+          <button type="button" class="sidebar-link" data-tab="complaints"><span>Complaints</span></button>
+          <button type="button" class="sidebar-link" data-tab="payments"><span>QR &amp; Payments</span></button>
+        </nav>
+      </aside>
+
+      <main class="dashboard-main">
+        <div id="owner-alert" class="alert" role="alert"></div>
+        <div id="owner-tab-content">
+          <p class="section-subtitle">Loading your business workspace...</p>
+        </div>
+      </main>
+    </div>
+
+    <footer id="site-footer"></footer>
+    <script type="module" src="/js/owner-dashboard.js"></script>
+  </body>
+</html>

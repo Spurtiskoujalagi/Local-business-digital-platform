@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Businesses — LocalBiz</title>
+    <script src="/js/theme-init.js"></script>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <header id="site-header"></header>
+
+    <main>
+      <section class="page-header">
+        <div class="container">
+          <div class="breadcrumb">
+            <a href="/">Home</a>
+            <span>/</span>
+            <span>Businesses</span>
+          </div>
+          <h1 class="page-title">Local Business Directory</h1>
+          <p class="page-header-desc">
+            Search verified neighborhood businesses by name, products, services, location, rating, or category.
+          </p>
+        </div>
+      </section>
+
+      <section class="section-block">
+        <div class="container">
+          <form class="filter-bar" id="filter-form">
+            <div class="filter-search-wrap">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <input
+                type="search"
+                id="search-input"
+                class="filter-input"
+                placeholder="Search business, product, or service..."
+                aria-label="Search businesses"
+              />
+            </div>
+
+            <input
+              type="text"
+              id="location-input"
+              class="filter-select"
+              style="padding: 0 12px;"
+              placeholder="Locality / Pincode (e.g., Kadri, 575001)"
+              aria-label="Filter by locality or pincode"
+            />
+
+            <select id="category-select" class="filter-select" aria-label="Filter by category">
+              <option value="all">All Categories</option>
+            </select>
+
+            <select id="rating-select" class="filter-select" style="flex: 0 1 150px;" aria-label="Minimum rating">
+              <option value="0">Any Rating</option>
+              <option value="4">4.0★ &amp; up</option>
+              <option value="4.5">4.5★ &amp; up</option>
+            </select>
+
+            <select id="sort-select" class="filter-select" style="flex: 0 1 165px;" aria-label="Sort businesses">
+              <option value="featured">Sort: Featured</option>
+              <option value="rating">Highest Rated</option>
+              <option value="views">Most Viewed</option>
+              <option value="newest">Newest</option>
+              <option value="name">Name (A–Z)</option>
+            </select>
+
+            <label style="display: inline-flex; align-items: center; gap: 6px; font-size: 0.875rem; color: var(--text-secondary); cursor: pointer;">
+              <input type="checkbox" id="verified-checkbox" />
+              Verified only
+            </label>
+
+            <button type="submit" class="btn btn--primary">Search</button>
+            <button type="button" id="clear-filters-btn" class="btn btn--secondary">Reset</button>
+          </form>
+
+          <div class="pill-row" id="category-pills"></div>
+
+          <div class="results-summary">
+            <span id="results-count">Loading businesses...</span>
+            <div style="display: flex; align-items: center; gap: 16px;">
+              <a href="/nearby" class="link-action">Find Nearby</a>
+              <a href="/register-business" class="link-action">+ Register a Business</a>
+            </div>
+          </div>
+
+          <div class="businesses-grid" id="businesses-grid"></div>
+          <div class="pagination-bar" id="pagination-bar"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer"></footer>
+
+    <script type="module" src="/js/businesses.js"></script>
+  </body>
+</html>

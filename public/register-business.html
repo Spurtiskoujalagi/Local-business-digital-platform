@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register Business — LocalBiz</title>
+    <script src="/js/theme-init.js"></script>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <header id="site-header"></header>
+
+    <main class="auth-section">
+      <div class="container">
+        <div class="form-card form-card--wide">
+          <div class="form-card-header">
+            <h1 class="form-card-title">Register Your Local Business</h1>
+            <p class="form-card-subtitle">
+              Share your services, location, and contact details so nearby customers can reach you.
+            </p>
+          </div>
+
+          <div class="alert" id="form-alert" role="alert"></div>
+
+          <form id="business-form" novalidate>
+            <div class="form-section">
+              <h2 class="form-section-title">Basic Information</h2>
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label for="name" class="form-label">Business Name <span class="required-mark">*</span></label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    class="form-control"
+                    placeholder="e.g., Oakwood Bakery & Cafe"
+                    required
+                  />
+                  <p class="field-error" data-error-for="name"></p>
+                </div>
+
+                <div class="form-group">
+                  <label for="category" class="form-label">Category <span class="required-mark">*</span></label>
+                  <select id="category" name="category" class="form-control" required>
+                    <option value="">Select a category</option>
+                    <option value="Restaurants">Restaurants</option>
+                    <option value="Cafes">Cafes</option>
+                    <option value="Grocery">Grocery</option>
+                    <option value="Shopping">Shopping</option>
+                    <option value="Salons">Salons</option>
+                    <option value="Hospitals">Hospitals</option>
+                    <option value="Education">Education</option>
+                    <option value="Automotive">Automotive</option>
+                    <option value="Home Services">Home Services</option>
+                    <option value="Fitness">Fitness</option>
+                    <option value="Technology">Technology</option>
+                  </select>
+                  <p class="field-error" data-error-for="category"></p>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-section">
+              <h2 class="form-section-title">Location &amp; Contact</h2>
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label for="contact_number" class="form-label">Contact Number <span class="required-mark">*</span></label>
+                  <input
+                    type="tel"
+                    id="contact_number"
+                    name="contact_number"
+                    class="form-control"
+                    placeholder="e.g., +91 98450 12345"
+                    required
+                  />
+                  <p class="field-error" data-error-for="contact_number"></p>
+                </div>
+
+                <div class="form-group">
+                  <label for="locality" class="form-label">Mangalore Locality</label>
+                  <select id="locality" name="locality" class="form-control">
+                    <option value="">Select locality (Mangalore, Karnataka)</option>
+                    <option value="Hampankatta">Hampankatta (575001)</option>
+                    <option value="Kadri">Kadri (575002)</option>
+                    <option value="Bejai">Bejai (575004)</option>
+                    <option value="Kankanady">Kankanady (575002)</option>
+                    <option value="Bendoor">Bendoor (575002)</option>
+                    <option value="Balmatta">Balmatta (575001)</option>
+                    <option value="Falnir">Falnir (575001)</option>
+                    <option value="Urwa">Urwa (575006)</option>
+                    <option value="Derebail">Derebail (575006)</option>
+                    <option value="Pandeshwar">Pandeshwar (575001)</option>
+                    <option value="Surathkal">Surathkal (575014)</option>
+                    <option value="Kottara">Kottara (575006)</option>
+                    <option value="Kuloor">Kuloor (575013)</option>
+                    <option value="Ullal">Ullal (575020)</option>
+                    <option value="Thokkottu">Thokkottu (575017)</option>
+                  </select>
+                  <p class="field-error" data-error-for="locality"></p>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="location" class="form-label">City / Area Label (Optional)</label>
+                <input
+                  type="text"
+                  id="location"
+                  name="location"
+                  class="form-control"
+                  placeholder="e.g., Kadri, Mangalore"
+                />
+                <p class="field-error" data-error-for="location"></p>
+              </div>
+
+              <div class="form-group">
+                <label for="address" class="form-label">Full Address <span class="required-mark">*</span></label>
+                <input
+                  type="text"
+                  id="address"
+                  name="address"
+                  class="form-control"
+                  placeholder="Street number, area, city, and PIN code"
+                  required
+                />
+                <p class="field-error" data-error-for="address"></p>
+              </div>
+            </div>
+
+            <div class="form-section">
+              <h2 class="form-section-title">Hours &amp; Services</h2>
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label for="whatsapp" class="form-label">WhatsApp Number (Optional)</label>
+                  <input
+                    type="tel"
+                    id="whatsapp"
+                    name="whatsapp"
+                    class="form-control"
+                    placeholder="e.g., +91 98450 12345"
+                  />
+                  <p class="field-error" data-error-for="whatsapp"></p>
+                </div>
+
+                <div class="form-group">
+                  <label for="email" class="form-label">Business Email (Optional)</label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    class="form-control"
+                    placeholder="contact@yourbusiness.com"
+                  />
+                  <p class="field-error" data-error-for="email"></p>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="opening_hours" class="form-label">Opening Hours (Optional)</label>
+                <input
+                  type="text"
+                  id="opening_hours"
+                  name="opening_hours"
+                  class="form-control"
+                  placeholder="Mon - Sat: 9:00 AM - 7:00 PM"
+                />
+                <p class="field-error" data-error-for="opening_hours"></p>
+              </div>
+
+              <div class="form-group">
+                <label for="services_offered" class="form-label">Key Services Offered (Optional)</label>
+                <input
+                  type="text"
+                  id="services_offered"
+                  name="services_offered"
+                  class="form-control"
+                  placeholder="Comma-separated, e.g., Custom Cakes, Sourdough Bread, Coffee"
+                />
+                <p class="field-error" data-error-for="services_offered"></p>
+              </div>
+
+              <div class="form-group">
+                <label for="description" class="form-label">Business Description <span class="required-mark">*</span></label>
+                <textarea
+                  id="description"
+                  name="description"
+                  class="form-control"
+                  placeholder="Describe what your business offers, your experience, and how you help local customers."
+                  required
+                ></textarea>
+                <p class="field-error" data-error-for="description"></p>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--lg btn--full" id="submit-btn">
+              Submit Business Listing
+            </button>
+          </form>
+        </div>
+      </div>
+    </main>
+
+    <footer id="site-footer"></footer>
+
+    <script type="module" src="/js/register-business.js"></script>
+  </body>
+</html>

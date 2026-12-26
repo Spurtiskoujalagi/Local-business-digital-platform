@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Customer Dashboard — LocalBiz</title>
+    <script src="/js/theme-init.js"></script>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <header id="site-header"></header>
+
+    <div class="dashboard-shell">
+      <aside class="dashboard-sidebar">
+        <div class="sidebar-heading">
+          <div class="sidebar-role-label">Customer Portal</div>
+          <div class="sidebar-user-name" id="sidebar-user-name">Loading...</div>
+        </div>
+        <nav class="sidebar-nav" id="customer-sidebar-nav">
+          <button type="button" class="sidebar-link is-active" data-tab="overview"><span>Overview</span></button>
+          <button type="button" class="sidebar-link" data-tab="favourites"><span>Favourite Businesses</span></button>
+          <button type="button" class="sidebar-link" data-tab="wishlist"><span>Saved Wishlist</span></button>
+          <button type="button" class="sidebar-link" data-tab="bookings"><span>My Bookings</span></button>
+          <button type="button" class="sidebar-link" data-tab="enquiries"><span>My Enquiries</span></button>
+          <button type="button" class="sidebar-link" data-tab="payments"><span>Payment History</span></button>
+          <button type="button" class="sidebar-link" data-tab="history"><span>Recently Viewed</span></button>
+          <button type="button" class="sidebar-link" data-tab="complaints"><span>Complaints</span></button>
+          <button type="button" class="sidebar-link" data-tab="notifications"><span>Notifications</span></button>
+          <button type="button" class="sidebar-link" data-tab="profile"><span>Profile &amp; Security</span></button>
+        </nav>
+      </aside>
+
+      <main class="dashboard-main">
+        <div id="dashboard-alert" class="alert" role="alert"></div>
+        <div id="customer-tab-content">
+          <p class="section-subtitle">Loading your dashboard...</p>
+        </div>
+      </main>
+    </div>
+
+    <footer id="site-footer"></footer>
+    <script type="module" src="/js/customer-dashboard.js"></script>
+  </body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login — LocalBiz</title>
+    <script src="/js/theme-init.js"></script>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <header id="site-header"></header>
+
+    <main class="auth-section">
+      <div class="container">
+        <div class="form-card">
+          <div class="form-card-header">
+            <h1 class="form-card-title">Welcome back</h1>
+            <p class="form-card-subtitle">Sign in to your LocalBiz account to manage listings.</p>
+          </div>
+
+          <div class="alert" id="form-alert" role="alert"></div>
+
+          <form id="login-form" novalidate>
+            <div class="form-group">
+              <label for="email" class="form-label">Email Address <span class="required-mark">*</span></label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                class="form-control"
+                placeholder="you@example.com"
+                autocomplete="email"
+                required
+              />
+              <p class="field-error" data-error-for="email"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="password" class="form-label">Password <span class="required-mark">*</span></label>
+              <input
+                type="password"
+                id="password"
+                name="password"
+                class="form-control"
+                placeholder="Enter your password"
+                autocomplete="current-password"
+                required
+              />
+              <p class="field-error" data-error-for="password"></p>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--lg btn--full" id="submit-btn">
+              Sign In
+            </button>
+          </form>
+
+          <p class="form-footer-note" style="margin-top: 14px;">
+            <a href="#" id="forgot-password-link">Forgot your password?</a>
+          </p>
+
+          <p class="form-footer-note">
+            New to LocalBiz? <a href="/register">Create an account</a>
+          </p>
+
+          <div class="location-box" style="margin-top: 20px; font-size: 0.8125rem; color: var(--text-secondary);">
+            <div style="font-weight: 600; color: var(--text-primary); margin-bottom: 6px;">Demo Accounts</div>
+            <div>Customer: <code>customer@localbiz.in</code> / <code>Customer@123</code></div>
+            <div>Owner: <code>owner@localbiz.in</code> / <code>Owner@123</code></div>
+            <div>Admin: <code>admin@localbiz.in</code> / <code>Admin@123</code></div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer id="site-footer"></footer>
+
+    <script type="module" src="/js/auth.js"></script>
+  </body>
+</html>

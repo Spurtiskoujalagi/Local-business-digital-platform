@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard — LocalBiz</title>
+    <script src="/js/theme-init.js"></script>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <header id="site-header"></header>
+
+    <div class="dashboard-shell">
+      <aside class="dashboard-sidebar">
+        <div class="sidebar-heading">
+          <div class="sidebar-role-label">Administrator</div>
+          <div class="sidebar-user-name" id="sidebar-user-name">Admin</div>
+        </div>
+        <nav class="sidebar-nav" id="admin-sidebar-nav">
+          <button type="button" class="sidebar-link is-active" data-tab="overview"><span>Overview</span></button>
+          <button type="button" class="sidebar-link" data-tab="verifications"><span>Verifications</span></button>
+          <button type="button" class="sidebar-link" data-tab="businesses"><span>Businesses</span></button>
+          <button type="button" class="sidebar-link" data-tab="owners"><span>Business Owners</span></button>
+          <button type="button" class="sidebar-link" data-tab="customers"><span>Customers</span></button>
+          <button type="button" class="sidebar-link" data-tab="catalog"><span>Products &amp; Services</span></button>
+          <button type="button" class="sidebar-link" data-tab="bookings"><span>Bookings</span></button>
+          <button type="button" class="sidebar-link" data-tab="complaints"><span>Complaints</span></button>
+          <button type="button" class="sidebar-link" data-tab="moderation"><span>Reviews &amp; Offers</span></button>
+          <button type="button" class="sidebar-link" data-tab="payments"><span>Payments</span></button>
+          <button type="button" class="sidebar-link" data-tab="categories"><span>Categories</span></button>
+          <button type="button" class="sidebar-link" data-tab="localities"><span>Mangalore Localities</span></button>
+          <button type="button" class="sidebar-link" data-tab="reports"><span>Reports &amp; Analytics</span></button>
+          <button type="button" class="sidebar-link" data-tab="settings"><span>Settings &amp; Logs</span></button>
+        </nav>
+      </aside>
+
+      <main class="dashboard-main">
+        <div id="admin-alert" class="alert" role="alert"></div>
+        <div id="admin-tab-content">
+          <p class="section-subtitle">Loading administrator console...</p>
+        </div>
+      </main>
+    </div>
+
+    <footer id="site-footer"></footer>
+    <script type="module" src="/js/admin-dashboard.js"></script>
+  </body>
+</html>

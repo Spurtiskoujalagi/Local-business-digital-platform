@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Business Details — LocalBiz</title>
+    <script src="/js/theme-init.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <header id="site-header"></header>
+
+    <main>
+      <section class="page-header">
+        <div class="container">
+          <div class="breadcrumb">
+            <a href="/">Home</a>
+            <span>/</span>
+            <a href="/businesses">Businesses</a>
+            <span>/</span>
+            <span id="breadcrumb-name">Details</span>
+          </div>
+          <div id="details-header-content">
+            <h1 class="page-title">Loading business...</h1>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-block">
+        <div class="container" id="business-details-container">
+          <p class="section-subtitle">Fetching business information...</p>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer"></footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script type="module" src="/js/business-details.js"></script>
+  </body>
+</html>

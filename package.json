@@ -1,0 +1,27 @@
+{
+  "name": "localbiz-platform",
+  "version": "1.0.0",
+  "description": "LocalBiz - Local Business Digital Platform connecting local business owners with customers",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node --watch backend/server.js"
+  },
+  "keywords": [
+    "localbiz",
+    "local-business",
+    "express",
+    "mysql"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^2.5.0",
+    "mysql2": "^3.12.0",
+    "nodemailer": "^10.6.3",
+    "qrcode": "^1.5.4"
+  }
+}
